@@ -1,6 +1,6 @@
 export const links = {
   github: "https://github.com/bigdoanh-dev",
-  linkedin: "https://www.linkedin.com/in/nguyễn-doanh-0425093ab/",
+  linkedin: "https://www.linkedin.com/in/nguyễn-viết-doanh-0425093ab/",
   email: "mailto:vietdoanhk5@gmail.com",
   docprep: "https://github.com/bigdoanh-dev/Docprep",
   memory: "https://github.com/bigdoanh-dev/Docprep/tree/feat/multi-turn-memory-fixes",
