@@ -61,7 +61,6 @@
 
 **Công nghệ** · React, TypeScript, Python, FastAPI, PostgreSQL, pgvector, Redis, Docker, Ollama, BGE-M3, RAG, SSE.
 
-**Source** · [main](https://github.com/bigdoanh-dev/Docprep/tree/main) · [feat/multi-turn-memory-fixes](https://github.com/bigdoanh-dev/Docprep/tree/feat/multi-turn-memory-fixes)
 
 ---
 
