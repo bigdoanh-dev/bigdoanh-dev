@@ -542,10 +542,6 @@ export default function App() {
                   <li>Kiểm thử hồi quy định tuyến, bộ nhớ và giao diện; rà soát lỗi đăng nhập, tham chiếu và hiển thị trên màn hình nhỏ.</li>
                 </ul>
                 <p className="mt-4 text-sm text-cyan-300">React · TypeScript · Python · FastAPI · PostgreSQL · pgvector · Redis · Docker · Ollama · BGE-M3 · RAG · SSE</p>
-                <div className="flex flex-wrap gap-3 mt-5">
-                  <a href="https://github.com/bigdoanh-dev/Docprep/tree/main" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 px-3 py-2 bg-slate-700/50 rounded-lg text-sm text-cyan-300"><Github className="w-4 h-4" /> main <ExternalLink className="w-4 h-4" /></a>
-                  <a href="https://github.com/bigdoanh-dev/Docprep/tree/feat/multi-turn-memory-fixes" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 px-3 py-2 bg-slate-700/50 rounded-lg text-sm text-cyan-300"><Github className="w-4 h-4" /> feat/multi-turn-memory-fixes <ExternalLink className="w-4 h-4" /></a>
-                </div>
               </div>
             </AnimatedSection>
           </div>
@@ -802,11 +798,6 @@ export default function App() {
                   description: 'Trợ lý học tập ứng dụng LLM cho giáo dục y học dự phòng, truy xuất học liệu và hội thoại theo ngữ cảnh.',
                   role: 'Phát triển giao diện học tập web và mobile, đăng nhập, thi thử, xem lại đáp án và biểu đồ tiến độ. Cải thiện định tuyến, giải tham chiếu, chuyển chủ đề, tóm tắt có nguồn và bộ nhớ liên phiên Nhớ/Quên với kiểm tra quyền và sự đồng ý. Kiểm thử hồi quy và giao diện màn hình nhỏ.',
                   tech: ['React', 'TypeScript', 'Python', 'FastAPI', 'PostgreSQL', 'pgvector', 'Redis', 'Docker', 'Ollama', 'BGE-M3', 'RAG', 'SSE'],
-                  github: 'https://github.com/bigdoanh-dev/Docprep',
-                  branches: [
-                    { name: 'main', url: 'https://github.com/bigdoanh-dev/Docprep/tree/main' },
-                    { name: 'feat/multi-turn-memory-fixes', url: 'https://github.com/bigdoanh-dev/Docprep/tree/feat/multi-turn-memory-fixes' },
-                  ],
                   icon: Brain,
                   color: 'from-blue-500 to-cyan-500',
                   image: null,
@@ -937,15 +928,7 @@ export default function App() {
                           </span>
                         ))}
                       </div>
-                      {'branches' in project && project.branches && (
-                        <div className="flex flex-wrap gap-2 mb-4">
-                          {project.branches.map((branch) => (
-                            <a key={branch.name} href={branch.url} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 text-xs text-cyan-300 bg-slate-700/50 rounded-lg px-2 py-1 break-all">
-                              <Github className="w-3 h-3" /> {branch.name} <ExternalLink className="w-3 h-3" />
-                            </a>
-                          ))}
-                        </div>
-                      )}
+                      {'github' in project && project.github && (
                       <a
                         href={project.github}
                         target="_blank"
@@ -956,6 +939,7 @@ export default function App() {
                         Xem trên GitHub
                         <ExternalLink className="w-4 h-4" />
                       </a>
+                      )}
                     </div>
                   </div>
                 </AnimatedSection>
@@ -1211,8 +1195,6 @@ export default function App() {
                       <div className="space-y-3">
                         <h4 className="font-semibold">GitHub Projects</h4>
                         {[
-                          { name: 'DocPrep · main', url: 'https://github.com/bigdoanh-dev/Docprep/tree/main' },
-                          { name: 'DocPrep · multi-turn-memory-fixes', url: 'https://github.com/bigdoanh-dev/Docprep/tree/feat/multi-turn-memory-fixes' },
                           { name: 'AILSS · RabbitMQ & AI', url: 'https://github.com/bigdoanh-dev/AILSS-AI-Powered-Learning-Support-System.' },
                           { name: 'OCR & chữ ký số', url: 'https://github.com/bigdoanh-dev/OCR_test' },
                           { name: 'Dự án .NET', url: 'https://github.com/bigdoanh-dev/Quanlynhatro.net.git' },
