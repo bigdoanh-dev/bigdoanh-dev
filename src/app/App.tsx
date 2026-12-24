@@ -319,7 +319,7 @@ export default function App() {
                   <div className="text-xl sm:text-2xl text-slate-300 h-20">
                     <TypeAnimation
                       sequence={[
-                        'AI & Backend Development Intern tại AIRC',
+                        'AI & Fullstack Development Intern tại AIRC',
                         2000,
                         'AI, Backend & RAG',
                         2000,
@@ -337,7 +337,7 @@ export default function App() {
                   </div>
 
                   <p className="text-lg text-slate-400 leading-relaxed max-w-2xl">
-                    Sinh viên Công nghệ phần mềm tại Trường Đại học Điện lực, GPA 3.43/4. Tôi đang thực tập AI & Backend tại AIRC, tham gia phát triển AI Tutor, xử lý tài liệu và quản lý ngữ cảnh hội thoại. Tôi cũng tham gia nghiên cứu về bảo mật dữ liệu, RabbitMQ và OCR.
+                    Sinh viên Công nghệ phần mềm tại Trường Đại học Điện lực, GPA 3.43/4. Tôi thực tập AI & Fullstack tại AIRC, phát triển ứng dụng AI và backend với LLM, RAG, hội thoại đa lượt và quản lý bộ nhớ.
                   </p>
 
                   {/* Stats */}
@@ -451,7 +451,7 @@ export default function App() {
                   <div className="space-y-4 text-slate-300 leading-relaxed">
                     <p className="text-lg">
                       Tôi là <span className="font-semibold text-cyan-400">Nguyễn Viết Doanh</span>, sinh viên Công nghệ phần mềm tại Trường Đại học Điện lực,
-                      GPA 3.43/4. Hiện tôi thực tập AI & Backend tại AIRC, tập trung vào AI Tutor, RAG và quản lý ngữ cảnh hội thoại.
+                      GPA 3.43/4. Hiện tôi thực tập AI & Fullstack tại AIRC, tập trung vào AI Tutor, RAG và quản lý ngữ cảnh hội thoại.
                     </p>
                     <p>
                       Trong quá trình học tập, tôi đã thực hiện nhiều dự án học phần như hệ thống quản lý nhà trọ bằng .NET và Java,
@@ -528,16 +528,20 @@ export default function App() {
                 <div className="flex flex-wrap items-start gap-4 mb-5">
                   <div className="p-3 rounded-xl bg-gradient-to-r from-blue-500 to-cyan-500"><Briefcase className="w-6 h-6" /></div>
                   <div className="flex-1">
-                    <h3 className="text-2xl font-bold">AI / Backend Intern</h3>
+                    <h3 className="text-2xl font-bold">AI & Fullstack Development Intern</h3>
                     <p className="text-slate-300">AIRC · Viện Công nghệ thông tin, ĐHQGHN</p>
                   </div>
                   <span className="px-3 py-1 bg-cyan-500/20 rounded-full text-sm text-cyan-300">10/2026 – Hiện tại</span>
                 </div>
-                <p className="text-slate-300 leading-relaxed mb-4">Tham gia phát triển DocPrep – AI Tutor hỗ trợ học tập y khoa.</p>
+                <p className="text-slate-300 leading-relaxed mb-4">DocPrep – AI Tutor: trợ lý học tập ứng dụng LLM cho giáo dục y học dự phòng.</p>
                 <ul className="list-disc pl-5 space-y-2 text-slate-300 leading-relaxed">
-                  <li>Trên nhánh main, tham gia giao diện học tập, thi thử, theo dõi tiến độ và tích hợp API.</li>
-                  <li>Trên nhánh feat/multi-turn-memory-fixes, phát triển và kiểm thử luồng hội thoại nhiều lượt, tham chiếu ngữ cảnh, tóm tắt phiên và quản lý bộ nhớ theo sự đồng ý của người dùng.</li>
+                  <li>Phát triển giao diện học tập web và mobile, cải thiện đăng nhập bằng tên tài khoản, mật khẩu và thông báo lỗi.</li>
+                  <li>Hoàn thiện luồng thi thử, xem lại đáp án và biểu đồ tiến độ theo chuyên khoa, đề mục, vấn đề; hiển thị trích dẫn học liệu trong phần giải thích.</li>
+                  <li>Cải thiện định tuyến hội thoại, giải tham chiếu và chuyển chủ đề; xử lý câu hỏi độc lập và yêu cầu làm rõ.</li>
+                  <li>Bổ sung tóm tắt hội thoại bằng trích rút có nguồn, quản lý ngữ cảnh và bộ nhớ liên phiên; tích hợp Nhớ/Quên cùng kiểm tra quyền và sự đồng ý.</li>
+                  <li>Kiểm thử hồi quy định tuyến, bộ nhớ và giao diện; rà soát lỗi đăng nhập, tham chiếu và hiển thị trên màn hình nhỏ.</li>
                 </ul>
+                <p className="mt-4 text-sm text-cyan-300">React · TypeScript · Python · FastAPI · PostgreSQL · pgvector · Redis · Docker · Ollama · BGE-M3 · RAG · SSE</p>
                 <div className="flex flex-wrap gap-3 mt-5">
                   <a href="https://github.com/bigdoanh-dev/Docprep/tree/main" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 px-3 py-2 bg-slate-700/50 rounded-lg text-sm text-cyan-300"><Github className="w-4 h-4" /> main <ExternalLink className="w-4 h-4" /></a>
                   <a href="https://github.com/bigdoanh-dev/Docprep/tree/feat/multi-turn-memory-fixes" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 px-3 py-2 bg-slate-700/50 rounded-lg text-sm text-cyan-300"><Github className="w-4 h-4" /> feat/multi-turn-memory-fixes <ExternalLink className="w-4 h-4" /></a>
@@ -576,22 +580,22 @@ export default function App() {
                 },
                 {
                   title: 'Mục tiêu ngắn hạn',
-                  subtitle: 'Thực tập / Fresher',
-                  description: 'Tìm cơ hội thực tập để rèn luyện quy trình làm sản phẩm thực tế, cải thiện kỹ năng lập trình, làm việc nhóm và giao tiếp trong dự án.',
+                  subtitle: 'AI / Backend Fresher',
+                  description: 'Tiếp tục phát triển năng lực xây dựng ứng dụng AI và backend qua triển khai, kiểm thử và làm việc nhóm.',
                   icon: Code,
                   color: 'from-purple-500 to-pink-500',
                 },
                 {
                   title: 'Mục tiêu tương lai gần',
-                  subtitle: 'Mobile Developer',
-                  description: 'Phát triển theo hướng Mobile Development, xây dựng ứng dụng có giao diện thân thiện, luồng sử dụng rõ ràng và có khả năng kết nối API/backend.',
+                  subtitle: 'AI Engineer / Backend Developer',
+                  description: 'Phát triển ứng dụng AI và backend, tập trung vào tích hợp LLM, RAG, quản lý ngữ cảnh và bộ nhớ hội thoại.',
                   icon: Smartphone,
                   color: 'from-green-500 to-teal-500',
                 },
                 {
                   title: 'Mục tiêu dài hạn',
-                  subtitle: 'Senior Full Stack Developer',
-                  description: 'Phát triển thành lập trình viên Full Stack có thể tham gia xây dựng hệ thống Web, Mobile và tích hợp AI vào sản phẩm thực tế.',
+                  subtitle: 'AI Engineer / Backend Developer chuyên sâu',
+                  description: 'Phát triển hệ thống AI và backend có khả năng mở rộng, tích hợp bảo mật và vận hành trong sản phẩm thực tế.',
                   icon: Rocket,
                   color: 'from-orange-500 to-red-500',
                 },
@@ -708,25 +712,39 @@ export default function App() {
             <div className="grid lg:grid-cols-3 gap-6">
               {[
                 {
-                  category: 'Kỹ năng chính',
-                  icon: Code,
-                  color: 'from-blue-500 to-cyan-500',
-                  description: 'Các kỹ năng đã sử dụng trong dự án học phần và đang tiếp tục củng cố.',
-                  items: ['.NET Core (1 năm)', 'Java (< 1 năm)', 'React (< 1 năm)', 'CSS (1 năm)', 'Git/GitHub (1 năm)', 'HTML5 (1 năm)', 'JavaScript (1 năm)', 'MySQL (1 năm)', 'UI-UX (1 năm)'],
+                  category: 'AI Engineering', icon: Brain, color: 'from-blue-500 to-cyan-500',
+                  description: 'Tích hợp mô hình và quản lý hội thoại.',
+                  items: ['LLM Integration', 'RAG', 'Multi-turn Dialogue', 'Conversational Memory', 'Context Management', 'Prompt Engineering', 'Ollama', 'BGE-M3'],
                 },
                 {
-                  category: 'Kỹ năng bổ sung',
-                  icon: Brain,
-                  color: 'from-purple-500 to-pink-500',
-                  description: 'Các công nghệ tôi đã tiếp cận qua dự án, nghiên cứu và sản phẩm demo.',
-                  items: ['Artificial Intelligence (< 1 năm)', 'Elasticsearch (< 1 năm)', 'Mobile Development (< 1 năm)', 'PostgreSQL (< 1 năm)', 'RabbitMQ (< 1 năm)', 'REST API (< 1 năm)', 'Python', 'FastAPI', 'RAG', 'LLM', 'OCR', 'Redis', 'Docker'],
+                  category: 'Backend & API', icon: Server, color: 'from-purple-500 to-pink-500',
+                  description: 'Phát triển dịch vụ và tích hợp API.',
+                  items: ['Python', 'FastAPI', 'Node.js', 'ASP.NET Core', 'REST API', 'SSE'],
                 },
                 {
-                  category: 'Kỹ năng mềm & ngoại ngữ',
-                  icon: Users,
-                  color: 'from-green-500 to-teal-500',
-                  description: 'Những kỹ năng hỗ trợ quá trình học tập, nghiên cứu và làm việc nhóm.',
-                  items: ['Thích nghi nhanh', 'Lắng nghe và tiếp thu góp ý', 'Học hỏi công nghệ mới', 'Thuyết trình', 'Viết báo cáo', 'Kiên trì', 'Làm việc nhóm', 'Tiếng Anh sơ cấp'],
+                  category: 'Database & Search', icon: Database, color: 'from-green-500 to-teal-500',
+                  description: 'Lưu trữ và truy xuất dữ liệu.',
+                  items: ['PostgreSQL', 'pgvector', 'Redis', 'Cassandra', 'MySQL', 'Elasticsearch'],
+                },
+                {
+                  category: 'Architecture', icon: Code, color: 'from-orange-500 to-red-500',
+                  description: 'Kiến trúc và xử lý bất đồng bộ.',
+                  items: ['Microservices', 'RabbitMQ', 'Event-driven', 'Docker Compose'],
+                },
+                {
+                  category: 'Security', icon: Shield, color: 'from-blue-500 to-cyan-500',
+                  description: 'Bảo mật ứng dụng và dữ liệu.',
+                  items: ['Authentication', 'Authorization', 'RBAC', 'JWT', 'Encryption', 'Audit Logging'],
+                },
+                {
+                  category: 'Frontend & Tools', icon: Smartphone, color: 'from-purple-500 to-pink-500',
+                  description: 'Giao diện và công cụ phát triển.',
+                  items: ['React', 'React Native', 'Expo', 'JavaScript', 'TypeScript', 'Git', 'GitHub', 'Postman', 'Figma', 'PlantUML'],
+                },
+                {
+                  category: 'Kỹ năng mềm & ngoại ngữ', icon: Users, color: 'from-green-500 to-teal-500',
+                  description: 'Kỹ năng làm việc nhóm và nghiên cứu.',
+                  items: ['Thích nghi nhanh', 'Thuyết trình', 'Viết báo cáo', 'Làm việc nhóm', 'Tiếng Anh sơ cấp'],
                 },
               ].map((skill, index) => (
                 <AnimatedSection key={index} delay={index * 100}>
@@ -781,9 +799,9 @@ export default function App() {
                 {
                   period: '10/2026 - Hiện tại',
                   title: 'DocPrep – AI Tutor',
-                  description: 'Nền tảng hỗ trợ học tập y khoa với truy xuất tài liệu và hội thoại theo ngữ cảnh.',
-                  role: 'Tham gia giao diện học tập, thi thử và theo dõi tiến độ trên main. Phát triển và kiểm thử luồng hội thoại nhiều lượt, tóm tắt phiên và quản lý bộ nhớ trên feat/multi-turn-memory-fixes.',
-                  tech: ['Python', 'FastAPI', 'React', 'RAG', 'PostgreSQL', 'Redis'],
+                  description: 'Trợ lý học tập ứng dụng LLM cho giáo dục y học dự phòng, truy xuất học liệu và hội thoại theo ngữ cảnh.',
+                  role: 'Phát triển giao diện học tập web và mobile, đăng nhập, thi thử, xem lại đáp án và biểu đồ tiến độ. Cải thiện định tuyến, giải tham chiếu, chuyển chủ đề, tóm tắt có nguồn và bộ nhớ liên phiên Nhớ/Quên với kiểm tra quyền và sự đồng ý. Kiểm thử hồi quy và giao diện màn hình nhỏ.',
+                  tech: ['React', 'TypeScript', 'Python', 'FastAPI', 'PostgreSQL', 'pgvector', 'Redis', 'Docker', 'Ollama', 'BGE-M3', 'RAG', 'SSE'],
                   github: 'https://github.com/bigdoanh-dev/Docprep',
                   branches: [
                     { name: 'main', url: 'https://github.com/bigdoanh-dev/Docprep/tree/main' },
@@ -796,9 +814,9 @@ export default function App() {
                 {
                   period: '07/2026 - Hiện tại',
                   title: 'AILSS – Hệ thống hỗ trợ học tập tích hợp AI',
-                  description: 'Hệ thống hỗ trợ học tập tích hợp AI, có luồng xử lý thông điệp bất đồng bộ với RabbitMQ.',
-                  role: 'Tham gia nghiên cứu kiến trúc microservice và luồng gửi, nhận thông điệp phục vụ ngân hàng câu hỏi.',
-                  tech: ['RabbitMQ', 'Microservices', 'AI'],
+                  description: 'Nền tảng web và mobile dùng AI tạo bản nháp câu hỏi từ tài liệu để giảng viên rà soát và phê duyệt.',
+                  role: 'Thiết kế microservices với API Gateway, Cassandra, RabbitMQ và MinIO. Xây dựng AI Studio nhận tài liệu, cấu hình và kiểm tra câu hỏi theo mức độ nhận thức; cung cấp giao diện phê duyệt và AI Tutor có nguồn. Kết nối kết quả kiểm tra với đề xuất ôn tập. Thiết kế xử lý AI bất đồng bộ, kiểm soát quyền, xử lý lỗi LLM và ngăn tác vụ lặp.',
+                  tech: ['TypeScript', 'Node.js', 'Express', 'React', 'React Native', 'Cassandra', 'RabbitMQ', 'MinIO', 'LLM API', 'Docker Compose', 'Vitest', 'Playwright'],
                   github: 'https://github.com/bigdoanh-dev/AILSS-AI-Powered-Learning-Support-System.',
                   icon: MessageSquare,
                   color: 'from-purple-500 to-pink-500',
@@ -807,9 +825,9 @@ export default function App() {
                 {
                   period: '06/2026 - 12/2026',
                   title: 'Quản lý công văn với OCR và chữ ký số',
-                  description: 'Prototype quản lý công văn đi, đến, tích hợp nhận dạng văn bản và chữ ký số.',
-                  role: 'Tham gia xây dựng luồng nhập công văn, nhận dạng nội dung bằng OCR, theo dõi trạng thái và tìm hiểu tích hợp chữ ký số.',
-                  tech: ['OCR', 'PDF/CMS', 'Document Management'],
+                  description: 'Hệ thống thử nghiệm số hóa quy trình quản lý công văn đi và đến với OCR và chữ ký số.',
+                  role: 'Xây dựng giao diện tiếp nhận, đối soát OCR và chỉnh metadata; phát triển màn hình phân công, phê duyệt, trình ký và phát hành. Triển khai workflow và kiểm soát vai trò ở giao diện, kiểm tra thẩm quyền ký và ủy quyền; xây dựng tra cứu, lịch sử và quản lý người dùng.',
+                  tech: ['PaddleOCR', 'VietOCR', 'LayoutLMv3', 'OpenCV', 'scikit-image', 'PAdES', 'REST API'],
                   github: 'https://github.com/bigdoanh-dev/OCR_test',
                   icon: FileText,
                   color: 'from-red-500 to-rose-500',
@@ -971,10 +989,11 @@ export default function App() {
             <div className="max-w-5xl mx-auto space-y-4 sm:space-y-6">
               {[
                 {
-                  title: 'Nghiên cứu, thử nghiệm một số tính năng bảo mật trên hệ quản trị CSDL MariaDB và PostgreSQL',
-                  description: 'Đề tài tập trung nghiên cứu, thử nghiệm và đánh giá các tính năng bảo mật trên hai hệ quản trị cơ sở dữ liệu quan hệ MariaDB và PostgreSQL. Xây dựng ứng dụng Web quản lý hội thảo để kiểm chứng các cơ chế bảo mật trong môi trường thực tế.',
-                  contribution: 'Tham gia nghiên cứu các cơ chế bảo mật trên MariaDB và PostgreSQL. Hỗ trợ phân tích các chức năng Authentication, Access Control, Encryption, Audit Logging và Backup/Recovery. Tham gia so sánh điểm mạnh, hạn chế. Hỗ trợ xây dựng ứng dụng Web thử nghiệm. Tham gia tổng hợp kết quả và viết báo cáo.',
-                  paper: 'Security Features in MariaDB and PostgreSQL and Applying in Software Engineering · EEE-AM 2025',
+                  title: 'Nghiên cứu bảo mật trên MariaDB và PostgreSQL',
+                  period: '12/2024 – 05/2025 · Nhóm 4 thành viên',
+                  description: 'Nghiên cứu và đánh giá cơ chế bảo mật qua ứng dụng web quản lý hội thảo.',
+                  contribution: 'Nghiên cứu và so sánh Authentication, Access Control, Encryption, Audit Logging, Backup/Recovery và SQL Injection Testing. Xây dựng ứng dụng web thử nghiệm bằng ASP.NET Core và Blazor Server; tham gia tổng hợp kết quả, viết báo cáo và hoàn thiện tài liệu khoa học.',
+                  paper: 'Security Features in MariaDB and PostgreSQL and Applying in Software Engineering · EEE-AM 2025 · 12/2025',
                   status: 'Đã xuất bản trên IEEE',
                   type: 'published',
                   link: 'https://ieeexplore.ieee.org/document/11473793',
@@ -984,9 +1003,10 @@ export default function App() {
                 },
                 {
                   title: 'Hệ thống quản lý, lưu trữ và tìm kiếm tài liệu mã hóa trên Apache Spark & Elasticsearch',
-                  description: 'Đề tài nghiên cứu các tính năng bảo mật trên nền tảng Apache Spark và Elasticsearch, đồng thời ứng dụng vào phát triển hệ thống Web quản lý, lưu trữ và tìm kiếm tài liệu được mã hóa.',
-                  contribution: 'Tham gia nghiên cứu kiến trúc Apache Spark và Elasticsearch. Hỗ trợ phân tích mô hình Web quản lý tài liệu/hồ sơ nhạy cảm theo hướng bảo mật nhiều lớp. Tham gia mô tả luồng dữ liệu giữa Web Application, MySQL, Apache Spark và Elasticsearch. Hỗ trợ phân tích cơ chế tìm kiếm, kiểm soát truy cập và ghi nhật ký thao tác.',
-                  paper: 'Applying Security Features of Apache Spark and Elasticsearch Platforms for Encrypted Document Management, Storage, and Retrieval · IC3T 2026',
+                  period: '09/2025 – 02/2026 · Nhóm 9 thành viên',
+                  description: 'Hệ thống lưu trữ tài liệu mã hóa, tìm kiếm trên metadata bằng Elasticsearch và đồng bộ dữ liệu bằng Apache Spark.',
+                  contribution: 'Phân tích kiến trúc Spark và Elasticsearch, xây dựng luồng dữ liệu giữa web, MySQL, Spark và Elasticsearch. Tham gia xây dựng tìm kiếm metadata, kiểm soát truy cập và ghi nhật ký; nghiên cứu tìm kiếm trên metadata mã hóa và tổng hợp kết quả báo cáo.',
+                  paper: 'Applying Security Features of Apache Spark and Elasticsearch Platforms for Encrypted Document Management, Storage, and Retrieval · IC3T 2026 · 07/2026 · Paper 28',
                   status: 'Đã chấp nhận · Chờ xuất bản',
                   type: 'completed',
                   icon: Search,
@@ -995,12 +1015,13 @@ export default function App() {
                 },
                 {
                   title: 'Hệ thống quản lý thông điệp RabbitMQ kết hợp AI',
-                  period: '06/2026 – 12/2026',
-                  paper: 'A RabbitMQ-Driven Microservice Architecture Integrated with Generative AI for Educational Question Bank Management · ICMEET 2026',
-                  award: 'Best Paper Award – Top 5%',
+                  period: '06/2026 – 12/2026 · Nhóm 6 thành viên',
+                  paper: 'A RabbitMQ-Driven Microservice Architecture Integrated with Generative AI for Educational Question Bank Management · ICMEET 2026 · 08/2026 · Paper 109',
+                  award: 'Best Paper Award – Top 5% bài trình bày',
                   repo: 'https://github.com/bigdoanh-dev/AILSS-AI-Powered-Learning-Support-System.',
-                  description: 'Sản phẩm đang nghiên cứu dùng RabbitMQ và AI để hỗ trợ tạo sinh, quản lý ngân hàng câu hỏi trắc nghiệm.',
-                  contribution: 'Tôi tham gia thiết kế prototype luồng gửi/nhận thông điệp, xây dựng hàng đợi xử lý câu hỏi, mô phỏng bước tạo/phân loại câu hỏi bằng AI và kiểm tra cách hệ thống xử lý khi có nhiều yêu cầu.',
+                  description: 'Nghiên cứu hệ thống tạo sinh và quản lý ngân hàng câu hỏi trắc nghiệm bằng Generative AI và RabbitMQ.',
+                  contribution: 'Phát triển API tiếp nhận yêu cầu sinh câu hỏi, cho phép giảng viên cấu hình số lượng và loại câu hỏi. Phân tích nghiệp vụ quản lý câu hỏi, đáp án, chủ đề, độ khó và trạng thái duyệt. Thiết kế xử lý bất đồng bộ bằng RabbitMQ, nghiên cứu microservices, cấu hình Docker Compose và script thiết lập môi trường.',
+
                   status: 'Đã chấp nhận · Chờ xuất bản',
                   type: 'completed',
                   icon: MessageSquare,
@@ -1019,11 +1040,12 @@ export default function App() {
                 },
                 {
                   title: 'Hệ thống quản lý công văn ứng dụng OCR và chữ ký số',
-                  period: '06/2026 – 12/2026',
+                  period: '06/2026 – 12/2026 · Nhóm 9 thành viên',
                   paper: 'A Workflow-Centric System Integrating Domain-Adapted OCR and PDF/CMS Digital Signatures for Incoming and Outgoing Vietnamese Official Documents',
                   repo: 'https://github.com/bigdoanh-dev/OCR_test',
-                  description: 'Sản phẩm đang nghiên cứu hỗ trợ quản lý công văn đi/đến bằng OCR, chữ ký số và quy trình xử lý điện tử.',
-                  contribution: 'Tôi tham gia xây dựng prototype quản lý công văn: nhập công văn, nhận dạng nội dung bằng OCR, theo dõi trạng thái xử lý và tìm hiểu cách tích hợp chữ ký số vào quy trình xác nhận tài liệu.',
+                  description: 'Nghiên cứu hệ thống số hóa quy trình quản lý công văn đi và đến với OCR và chữ ký số.',
+                  contribution: 'Xây dựng giao diện tiếp nhận, tải tài liệu, đối soát OCR và chỉnh metadata trước khi ghi sổ. Phát triển màn hình phân công, phê duyệt, trình ký, phát hành; kiểm tra thẩm quyền ký và ủy quyền ở giao diện. Xây dựng tra cứu toàn văn, lịch sử, tóm tắt và quản lý người dùng, vai trò, phòng ban; viết tài liệu quy trình.',
+
                   status: 'Đã nộp · Chờ phản biện',
                   type: 'ongoing',
                   icon: FileText,
@@ -1225,7 +1247,7 @@ export default function App() {
                 <h3 className="text-2xl font-bold bg-gradient-to-r from-blue-400 to-cyan-400 bg-clip-text text-transparent mb-2">
                   Nguyễn Viết Doanh
                 </h3>
-                <p className="text-slate-400">IT Student | Full Stack Developer | AI & Security Researcher</p>
+                <p className="text-slate-400">AI & Fullstack Development Intern | AI & Backend</p>
               </div>
 
               <div className="flex justify-center gap-4 mb-6">
