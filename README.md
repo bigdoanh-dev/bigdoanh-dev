@@ -1,41 +1,30 @@
-# Portfolio cá nhân - Nguyễn Viết Doanh
+# Nguyễn Viết Doanh — Portfolio
 
-Website portfolio giới thiệu thông tin cá nhân, định hướng Dev Mobile, kỹ năng, dự án học tập, nghiên cứu khoa học và thông tin liên hệ của Nguyễn Viết Doanh.
+Portfolio cá nhân giới thiệu kinh nghiệm AI / Backend tại AIRC, dự án, nghiên cứu khoa học và kỹ năng chuyên môn.
 
-## Giới thiệu
+## Chạy trên máy
 
-Tôi là Nguyễn Viết Doanh, sinh viên năm 3 Trường Đại học Điện lực, GPA 3.39, định hướng phát triển trong lĩnh vực Web, Mobile, AI và bảo mật hệ thống. Tôi đang tập trung theo hướng Dev Mobile, đồng thời rèn luyện nền tảng Web, cơ sở dữ liệu, AI ứng dụng và bảo mật dữ liệu.
+Yêu cầu Node.js 22 và npm.
 
-Portfolio này được xây dựng để HR và nhà tuyển dụng có thể nắm nhanh hồ sơ cá nhân, kỹ năng, dự án môn học, sản phẩm nghiên cứu và cách tôi tham gia vào từng hạng mục công việc.
+~~~sh
+npm ci
+npm run dev
+~~~
 
-## Điểm nổi bật
+Tạo và xem bản build
 
-- Có kinh nghiệm làm các sản phẩm môn học về quản lý nhà trọ, hệ thống học trực tuyến, ứng dụng Mobile EduLMS và hệ thống sàng lọc theo triệu chứng.
-- Từng tham gia nghiên cứu có sản phẩm thử nghiệm về bảo mật cơ sở dữ liệu, Apache Spark, Elasticsearch, RabbitMQ, OCR, chữ ký số và hệ thống tư vấn tích hợp AI.
-- Có thể hỗ trợ nhiều phần việc trong nhóm: phân tích yêu cầu, thiết kế giao diện, xử lý CRUD, kết nối database, viết báo cáo và demo sản phẩm.
-- Kỹ năng mềm: thích nghi nhanh, lắng nghe góp ý, học hỏi công nghệ mới, thuyết trình, viết báo cáo, kiên trì và làm việc nhóm.
+~~~sh
+npm run build
+npm run preview
+~~~
 
-## Công nghệ sử dụng
+## Nội dung
 
-- React
-- TypeScript
-- Vite
-- Tailwind CSS
-- Radix UI
-- Lucide React
-- Motion
+Chỉnh sửa `src/app/content.ts` để cập nhật liên kết, dự án, bài báo và kỹ năng. Giao diện nằm trong `src/app/App.tsx` và `src/styles/portfolio.css`.
 
-## Nội dung nổi bật
+## GitHub Pages
 
-- Giới thiệu bản thân và mục tiêu nghề nghiệp
-- Kỹ năng chính, kỹ năng bổ sung, kỹ năng mềm và tiếng Anh sơ cấp
-- Dự án học tập theo timeline trong CV, kèm mô tả vai trò đã thực hiện
-- Các đề tài nghiên cứu kèm sản phẩm thử nghiệm, trạng thái và phần việc đang tham gia
-- Thông tin liên hệ và liên kết mạng xã hội
+Workflow `.github/workflows/deploy.yml` build và triển khai khi có thay đổi trên `main`. Trong Settings → Pages → Build and deployment, chọn **GitHub Actions** làm Source. Có thể chạy lại từ Actions → Deploy portfolio to GitHub Pages.
 
-## Repository
-
-```text
-https://github.com/doanhnguyen05/Profile-ca-nhan
-```
+Địa chỉ dự kiến: https://bigdoanh-dev.github.io/Profile-ca-nhan/
 
