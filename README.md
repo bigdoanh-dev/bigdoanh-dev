@@ -1,64 +1,51 @@
-# Nguyễn Viết Doanh
+# Portfolio cá nhân - Nguyễn Viết Doanh
 
-**AI & Backend Developer · Software Engineering**
+Website portfolio giới thiệu thông tin cá nhân, định hướng AI & Backend, kỹ năng, dự án học tập, nghiên cứu khoa học và thông tin liên hệ của Nguyễn Viết Doanh.
 
-Tôi là sinh viên Công nghệ phần mềm tại Trường Đại học Điện lực, hiện thực tập AI / Backend tại AIRC – Viện Công nghệ thông tin, ĐHQGHN. Tôi tập trung vào hệ thống AI hỗ trợ học tập, truy xuất tài liệu và quản lý ngữ cảnh hội thoại.
+## Giới thiệu
 
-[GitHub](https://github.com/bigdoanh-dev) · [LinkedIn](https://www.linkedin.com/in/nguyễn-viết-doanh-0425093ab/) · [Email](mailto:vietdoanhk5@gmail.com)
+Tôi là Nguyễn Viết Doanh, sinh viên Trường Đại học Điện lực, GPA 3.43/4, định hướng phát triển trong lĩnh vực Web, Mobile, AI và bảo mật hệ thống. Tôi đang tập trung theo hướng Dev Mobile, đồng thời rèn luyện nền tảng Web, cơ sở dữ liệu, AI ứng dụng và bảo mật dữ liệu.
 
-## Kinh nghiệm
+Portfolio này được xây dựng để HR và nhà tuyển dụng có thể nắm nhanh hồ sơ cá nhân, kỹ năng, dự án môn học, sản phẩm nghiên cứu và cách tôi tham gia vào từng hạng mục công việc.
 
-### AI / Backend Intern — AIRC
+## Điểm nổi bật
 
-*10/2026 – Hiện tại*
+- Có kinh nghiệm làm các sản phẩm môn học về quản lý nhà trọ, hệ thống học trực tuyến, ứng dụng Mobile EduLMS và hệ thống sàng lọc theo triệu chứng.
+- Từng tham gia nghiên cứu có sản phẩm thử nghiệm về bảo mật cơ sở dữ liệu, Apache Spark, Elasticsearch, RabbitMQ, OCR, chữ ký số và hệ thống tư vấn tích hợp AI.
+- Có thể hỗ trợ nhiều phần việc trong nhóm: phân tích yêu cầu, thiết kế giao diện, xử lý CRUD, kết nối database, viết báo cáo và demo sản phẩm.
+- Kỹ năng mềm: thích nghi nhanh, lắng nghe góp ý, học hỏi công nghệ mới, thuyết trình, viết báo cáo, kiên trì và làm việc nhóm.
 
-Tham gia phát triển DocPrep, nền tảng AI Tutor hỗ trợ học tập y khoa.
+## Kinh nghiệm và cập nhật
 
-- Tham gia xây dựng giao diện học tập, thi thử và theo dõi tiến độ, tích hợp API trên [nhánh main](https://github.com/bigdoanh-dev/Docprep/tree/main).
-- Phát triển và kiểm thử luồng hội thoại nhiều lượt, tham chiếu ngữ cảnh, tóm tắt phiên và quản lý bộ nhớ trên [nhánh feat/multi-turn-memory-fixes](https://github.com/bigdoanh-dev/Docprep/tree/feat/multi-turn-memory-fixes).
+- AI / Backend Intern tại AIRC – Viện Công nghệ thông tin, ĐHQGHN (10/2026 – hiện tại). Tham gia DocPrep trên [main](https://github.com/bigdoanh-dev/Docprep/tree/main) và [feat/multi-turn-memory-fixes](https://github.com/bigdoanh-dev/Docprep/tree/feat/multi-turn-memory-fixes).
+- Nghiên cứu RabbitMQ và AI, OCR và chữ ký số trong giai đoạn 06/2026 – 12/2026. Thông tin công bố và trạng thái được cập nhật trong mục Nghiên cứu trên website.
+- [GitHub](https://github.com/bigdoanh-dev) · [LinkedIn](https://www.linkedin.com/in/nguyễn-viết-doanh-0425093ab/)
 
-## Dự án
+## Công nghệ sử dụng
 
-| Dự án | Thời gian | Nội dung | Mã nguồn |
-| --- | --- | --- | --- |
-| DocPrep | 10/2026 – Hiện tại | AI Tutor, truy xuất tài liệu và hội thoại nhiều lượt | [Repository](https://github.com/bigdoanh-dev/Docprep) |
-| AILSS | 07/2026 – Hiện tại | Hệ thống hỗ trợ học tập tích hợp AI; nghiên cứu kiến trúc microservice với RabbitMQ | [Repository](https://github.com/bigdoanh-dev/AILSS-AI-Powered-Learning-Support-System.) |
-| OCR & chữ ký số | 06/2026 – 12/2026 | Nhận dạng công văn tiếng Việt, hiệu chỉnh OCR và tích hợp chữ ký số | [Repository](https://github.com/bigdoanh-dev/OCR_test) |
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+- Radix UI
+- Lucide React
+- Motion
 
-## Nghiên cứu khoa học
+## Nội dung nổi bật
 
-1. **Security Features in MariaDB and PostgreSQL and Applying in Software Engineering**  
-   EEE-AM 2025 · IEEE Xplore · Đã xuất bản · [DOI](https://doi.org/10.1109/EEE-AM66675.2025.11473793)
-2. **Applying Security Features of Apache Spark and Elasticsearch Platforms for Encrypted Document Management, Storage, and Retrieval**  
-   IC3T 2026 · Springer Nature · Đã chấp nhận
-3. **A RabbitMQ-Driven Microservice Architecture Integrated with Generative AI for Educational Question Bank Management**  
-   ICMEET 2026 · Springer Nature · Đã chấp nhận · **Best Paper Award – Top 5%**
-4. **A Workflow-Centric System Integrating Domain-Adapted OCR and PDF/CMS Digital Signatures for Incoming and Outgoing Vietnamese Official Documents**  
-   Innovations in Systems and Software Engineering · Springer Nature · Đã nộp, chờ phản biện
+- Giới thiệu bản thân và mục tiêu nghề nghiệp
+- Kỹ năng chính, kỹ năng bổ sung, kỹ năng mềm và tiếng Anh sơ cấp
+- Dự án học tập theo timeline trong CV, kèm mô tả vai trò đã thực hiện
+- Các đề tài nghiên cứu kèm sản phẩm thử nghiệm, trạng thái và phần việc đang tham gia
+- Thông tin liên hệ và liên kết mạng xã hội
 
-## Kỹ năng và học vấn
+## Repository
 
-- **AI & xử lý tài liệu** — RAG, LLM, OCR, embeddings, truy xuất lai
-- **Backend & dữ liệu** — Python, FastAPI, PostgreSQL, Redis, RabbitMQ
-- **Công cụ** — Git, Docker, React, TypeScript, GitHub Actions
-- **Trường Đại học Điện lực** — Công nghệ phần mềm, 09/2023 – Hiện tại, GPA 3.43/4
+```text
+https://github.com/bigdoanh-dev/Profile-ca-nhan
+```
 
-## Website portfolio
 
-Giao diện được xây dựng bằng React và Vite. Sau khi bật GitHub Pages với nguồn **GitHub Actions**, website sẽ được triển khai tại [bigdoanh-dev.github.io/Profile-ca-nhan](https://bigdoanh-dev.github.io/Profile-ca-nhan/).
+## GitHub Pages
 
-Chạy trên máy với Node.js 22 và npm
-
-~~~sh
-npm ci
-npm run dev
-~~~
-
-Tạo và xem bản build
-
-~~~sh
-npm run build
-npm run preview
-~~~
-
-Dữ liệu website nằm trong `src/app/content.ts`. Giao diện nằm trong `src/app/App.tsx` và `src/styles/portfolio.css`. Workflow `.github/workflows/deploy.yml` triển khai khi có thay đổi trên `main`.
+Workflow `.github/workflows/deploy.yml` hỗ trợ triển khai từ `main`. Trong Settings → Pages, chọn GitHub Actions để xuất bản website.
